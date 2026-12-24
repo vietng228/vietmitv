@@ -1,8 +1,8 @@
 {
   "packageName": "com.vxm.karaoke",
-  "versionCode": 201,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/vietng228/vietmitv/releases/download/karaoke-v2.0.0/VXM-Karaoke-2.0.0.apk",
-  "sha256": "0468ed1782e0847060cf7095a68108f655aa5ac9ad5b3e3980de5dfa2f719093",
-  "notes": "Bảng QR lớn giữa màn hình cho điện thoại đầu tiên, mã nhỏ cho máy 2–5. Trình phát mới tới 1080p, chọn độ phân giải trên TV. Bảng tìm có gợi ý tên bài, hỗ trợ màn hình cảm ứng. Hát nhóm tối đa 5 điện thoại, nâng/hạ tone, tua bài, cổ vũ, chấm điểm vui."
+  "versionCode": 202,
+  "versionName": "2.0.1",
+  "apkUrl": "https://github.com/vietng228/vietmitv/releases/download/karaoke-v2.0.1/VXM-Karaoke-2.0.1.apk",
+  "sha256": "dfb3cd85aae501cb208a02a66da04b5c886f761e805c0b2f08dbdd218173a013",
+  "notes": "Tìm bài bằng giọng nói qua Việt Ximi: nói \"tên bài + karaoke\", app mở danh sách để chọn bài."
 }
