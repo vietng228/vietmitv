@@ -2,7 +2,7 @@
   "packageName": "com.vxm.karaoke",
   "versionCode": 202,
   "versionName": "2.0.1",
-  "apkUrl": "https://github.com/vietng228/vietmitv/releases/download/karaoke-v2.0.1/VXM-Karaoke-2.0.1.apk",
+  "apkUrl": "https://github.com/vietng228/vietmitv/raw/refs/heads/main/VXM-Karaoke-2.0.1.apk",
   "sha256": "dfb3cd85aae501cb208a02a66da04b5c886f761e805c0b2f08dbdd218173a013",
   "notes": "Tìm bài bằng giọng nói qua Việt Ximi: nói \"tên bài + karaoke\", app mở danh sách để chọn bài."
 }
